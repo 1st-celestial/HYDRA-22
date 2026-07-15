@@ -1,0 +1,6 @@
+run = "python main.py"
+entrypoint = "main.py"
+
+[env]
+GROQ_API_KEY = "REPLACE_WITH_YOUR_KEY"
+DISCORD_TOKEN = "REPLACE_WITH_YOUR_TOKEN"
