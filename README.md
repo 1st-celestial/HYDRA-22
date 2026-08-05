@@ -99,6 +99,15 @@ python main.py
    - `DISCORD_TOKEN`
 4. Click **Run** - Bot is online!
 
+### 5. Optional UptimeRobot Ping
+
+After Replit gives you the app URL, create an HTTP(s) monitor for:
+```bash
+https://your-repl-url/health
+```
+
+The health endpoint uses Python's built-in HTTP server, so it does not add anything to `requirements.txt`.
+
 ## Project Structure
 
 ```
@@ -128,6 +137,7 @@ requests>=2.28.0
 - **Data Source**: Yahoo Finance (multi-timeframe)
 - **Hosting**: Replit.com (FREE tier available)
 - **Interface**: Discord Bot
+- **Uptime**: Built-in `/health` endpoint, no Flask required
 
 ---
 

@@ -14,6 +14,7 @@ import indicators
 import smc as smc_module
 import patterns
 import groq_client
+import health_server
 from modes import mode_manager, BotMode
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN", "")
@@ -351,4 +352,5 @@ async def help_cmd(ctx):
 
 if __name__ == "__main__":
     print("[Hydra-22] Starting...")
+    health_server.start_health_server_thread()
     bot.run(DISCORD_TOKEN)
