@@ -16,7 +16,6 @@ Hydra-22 is a **cloud-based Discord trading bot** that provides real-time market
 - ✅ **DeepSeek-R1 Reasoning** — Deep reasoning model for market analysis
 - ✅ **General AI Chat** — Ask anything, not just trading
 - ✅ **Live Mode** — Monitors market, sends up to 6 high-confidence entries
-- ✅ **24/7 Uptime** — Web server endpoint for uptime monitors
 - ✅ **Natural language** — "@hydra check gold" or "what's EUR doing right now"
 - ✅ **Multi-symbol support** — Gold (XAUUSD), EUR/USD, GBP/USD, USD/JPY
 
@@ -100,37 +99,6 @@ python main.py
    - `DISCORD_TOKEN`
 4. Click **Run** - Bot is online!
 
----
-
-## 24/7 Uptime Setup (UptimeRobot)
-
-The bot now includes a **web server** that runs alongside the Discord bot. This lets free uptime monitors keep your Replit instance awake.
-
-### Step-by-Step:
-
-1. **Find your Replit URL**
-   - After running, Replit shows a web view URL like:
-   - `https://hydra-22.your-username.repl.co`
-   - (Or check the "Webview" tab in Replit)
-
-2. **Create an UptimeRobot account** (FREE)
-   - Go to https://uptimerobot.com
-   - Sign up with email
-
-3. **Add a new monitor**
-   - Click **"Add New Monitor"**
-   - Monitor Type: **HTTP(s)**
-   - Friendly Name: `Hydra-22`
-   - URL: `https://hydra-22.your-username.repl.co/`
-   - Monitoring Interval: **5 minutes**
-   - Click **"Create Monitor"**
-
-4. **Done!** UptimeRobot pings your Replit every 5 minutes, preventing it from sleeping. The bot stays online 24/7.
-
-> **Note:** Free Replit accounts may still sleep during long inactivity. For guaranteed 24/7, consider Replit's paid plan or use the "Always On" feature.
-
----
-
 ## Project Structure
 
 ```
@@ -140,7 +108,6 @@ smc.py           → Smart Money Concepts (Order Blocks, FVG, BOS, CHoCH, Liquid
 patterns.py      → Chart patterns (H&S, Triangles, Flags, Wedges, Candlesticks)
 groq_client.py   → Groq AI client (chat + deep analysis + JSON parsing)
 modes.py         → Mode management (chat / analysis / live)
-web_server.py    → Flask web server for uptime pings
 ```
 
 ---
@@ -151,7 +118,6 @@ discord.py>=2.3.0
 yfinance>=0.2.0
 pandas>=1.5.0
 requests>=2.28.0
-flask>=2.3.0
 ```
 
 ---
@@ -162,7 +128,6 @@ flask>=2.3.0
 - **Data Source**: Yahoo Finance (multi-timeframe)
 - **Hosting**: Replit.com (FREE tier available)
 - **Interface**: Discord Bot
-- **Uptime**: UptimeRobot (FREE)
 
 ---
 

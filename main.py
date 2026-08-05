@@ -15,7 +15,6 @@ import smc as smc_module
 import patterns
 import groq_client
 from modes import mode_manager, BotMode
-import web_server
 
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN", "")
 
@@ -352,7 +351,4 @@ async def help_cmd(ctx):
 
 if __name__ == "__main__":
     print("[Hydra-22] Starting...")
-    # Start web server for uptime pings
-    web_server.start_web_server_thread(port=8080)
-    print("[Hydra-22] Web server started on port 8080")
     bot.run(DISCORD_TOKEN)
