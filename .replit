@@ -1,17 +1,6 @@
+run = "python main.py"
 entrypoint = "main.py"
-modules = ["python-3.10:v18-20230807-322e88b"]
-run = ["python3", "main.py"]
-hidden = [".pythonlibs"]
 
-[nix]
-channel = "stable-23_05"
-
-[unitTest]
-language = "python3"
-
-[gitHubImport]
-requiredFiles = [".replit", "replit.nix"]
-
-[deployment]
-run = ["python3", "main.py"]
-deploymentTarget = "cloudrun"
+[env]
+GROQ_API_KEY = "REPLACE_WITH_YOUR_KEY"
+DISCORD_TOKEN = "REPLACE_WITH_YOUR_TOKEN"

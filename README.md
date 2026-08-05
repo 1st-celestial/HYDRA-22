@@ -98,7 +98,6 @@ python main.py
 3. Add secrets in Replit's **Secrets** tab:
    - `GROQ_API_KEY`
    - `DISCORD_TOKEN`
-   - Do not put real keys in `.replit`; committed env values can override or expose secrets.
 4. Click **Run** - Bot is online!
 
 ---
